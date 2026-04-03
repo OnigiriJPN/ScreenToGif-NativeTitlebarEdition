@@ -19,3 +19,6 @@
 <img width="597" height="260" alt="image" src="https://github.com/user-attachments/assets/b9ff8bce-ad1d-4c78-b99b-183dde0ed971" />
 
 
+## ダウンロード
+最新版はこちら:
+https://github.com/OnigiriJPN/ScreenToGif-NativeTitlebarEdition/releases
