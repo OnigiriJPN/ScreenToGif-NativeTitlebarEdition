@@ -8,7 +8,7 @@
 - ネイティブタイトルバー対応（完全）
 #スクリーンショット
 
-<img width="613" height="267" alt="image" src="https://github.com/user-attachments/assets/349e9e6e-3442-4818-a0ae-9ae4c4ca8ea3" />
-本家版↑
-ネイティブ版↓
+<img width="613" height="267" alt="image" src="https://github.com/user-attachments/assets/349e9e6e-3442-4818-a0ae-9ae4c4ca8ea3" />  
+本家版↑  
+ネイティブ版↓  
 <img width="597" height="260" alt="image" src="https://github.com/user-attachments/assets/b9ff8bce-ad1d-4c78-b99b-183dde0ed971" />
